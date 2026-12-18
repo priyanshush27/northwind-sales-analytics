@@ -2,7 +2,6 @@
 
 A capstone project analysing two years of sales for Northwind Traders, a speciality food company: 830 orders from August 1994 to June 1996. The data was cleaned in **MySQL**, explored in **Excel**, and turned into an interactive **Power BI** report that answers 15 business questions.
 
-**Video walkthrough:** [Watch on YouTube](PASTE-YOUR-VIDEO-LINK-HERE)
 
 ![Power BI report – Home page](screenshots/Northwind%20Traders%20-%20Sales%20Analytics.png)
 
