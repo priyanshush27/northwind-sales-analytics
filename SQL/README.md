@@ -4,7 +4,7 @@ The MySQL 8.0 scripts behind this project, numbered in the order they run.
 
 | Order | File | What it does |
 |---|---|---|
-| 1 | [`01_data_checks`](01_data_checks/) | Read-only checks on six raw tables: duplicates, missing values, orphan keys, stray spaces, date logic and formats |
+| 1 | [`01_data_checks`](https://github.com/priyanshush27/northwind-sales-analytics/tree/main/SQL/01_data_checks) | Read-only checks on six raw tables: duplicates, missing values, orphan keys, stray spaces, date logic and formats |
 | 2 | [`02_data_cleaning.sql`](02_data_cleaning.sql) | Builds the eight `clean_` tables, then validates row counts and control totals. Raw tables are never changed |
 | 3 | [`03_create_views.sql`](03_create_views.sql) | Creates two views: `v_sales` (one row per order line) and `v_orders` (one row per order) |
 | 4 | [`04_analysis_queries.sql`](04_analysis_queries.sql) | Answers the 15 business questions, each with its question and a short answer above the query |

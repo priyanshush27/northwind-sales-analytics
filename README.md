@@ -9,12 +9,12 @@ A capstone project analysing two years of sales for Northwind Traders, a special
 
 | Folder | Contents |
 |---|---|
-| [`01_mece`](01_mece/) | MECE document: the analysis plan, data cleaning steps and project steps |
+| [`01_mece`](https://github.com/priyanshush27/northwind-sales-analytics/tree/main/01_mece) | MECE document: the analysis plan, data cleaning steps and project steps |
 | [`SQL`](SQL/) | MySQL scripts: data checks, cleaning, views, and the queries behind all 15 questions and 7 extra analyses |
-| [`02_Excel_eda`](02_Excel_eda/) | Excel EDA workbook: 15 questions, 7 extra analyses and an interactive dashboard |
-| [`Powerbi`](Powerbi/) | Power BI report (.pbix) and a PDF export of all 8 pages |
-| [`Presentation`](Presentation/) | Final presentation (15 slides) |
-| [`screenshots`](screenshots/) | One image per report page |
+| [`02_Excel_eda`](https://github.com/priyanshush27/northwind-sales-analytics/tree/main/02_Excel_eda) | Excel EDA workbook: 15 questions, 7 extra analyses and an interactive dashboard |
+| [`Powerbi`](https://github.com/priyanshush27/northwind-sales-analytics/tree/main/Powerbi) | Power BI report (.pbix) and a PDF export of all 8 pages |
+| [`Presentation`](https://github.com/priyanshush27/northwind-sales-analytics/tree/main/Presentation) | Final presentation (15 slides) |
+| [`screenshots`](https://github.com/priyanshush27/northwind-sales-analytics/tree/main/screenshots) | One image per report page |
 
 ## Key findings
 
