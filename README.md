@@ -10,6 +10,7 @@ A capstone project analysing two years of sales for Northwind Traders, a special
 | Folder | Contents |
 |---|---|
 | [`01_mece`](01_mece/) | MECE document: the analysis plan, data cleaning steps and project steps |
+| [`SQL`](SQL/) | MySQL scripts: data checks, cleaning, views, and the queries behind all 15 questions and 7 extra analyses |
 | [`02_Excel_eda`](02_Excel_eda/) | Excel EDA workbook: 15 questions, 7 extra analyses and an interactive dashboard |
 | [`Powerbi`](Powerbi/) | Power BI report (.pbix) and a PDF export of all 8 pages |
 | [`Presentation`](Presentation/) | Final presentation (15 slides) |
@@ -35,9 +36,9 @@ A capstone project analysing two years of sales for Northwind Traders, a special
 
 ## How it was built
 
-1. **MySQL:** cleaned the 8 tables into new `clean_` tables (trimmed text, fixed dates, filled blank regions, added days to ship and delivery status), then validated row counts and control totals.
+1. **MySQL** ([scripts](SQL/)): cleaned the 8 tables into new `clean_` tables (trimmed text, fixed dates, filled blank regions, added days to ship and delivery status), then validated row counts and control totals.
 2. **Excel:** answered each question with SQL results and charts, plus an interactive dashboard with slicers.
-3. **Power BI:** built a star-schema model with a Date table, 16 calculated columns and 32 DAX measures, then an 8-page report with navigation buttons.
+3. **Power BI:** built a star-schema model with a Date table, 17 calculated columns and 32 DAX measures, then an 8-page report with navigation buttons.
 
 Control totals match in all three tools: 830 orders, 2,155 order lines and 1,265,793.04 in revenue.
 
